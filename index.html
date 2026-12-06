@@ -4,22 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="virtual-protocol-site-verification" content="ec6d3d5d8c873f0aad83638ab937cf14" />
-<title>Yieldfy - Deterministic Yield Routing on Robinhood Chain</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238fe3c2'/%3E%3Cpath d='M18 18l14 16 14-16M32 34v14' stroke='%23000' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>Yieldfy - Deterministic Yield Routing on Starknet</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a5a9ff'/%3E%3Cpath d='M18 18l14 16 14-16M32 34v14' stroke='%23000' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#000000;
-    --card:#0c0d0d;
+    --card:#0b0b1a;
     --border:rgba(255,255,255,0.09);
     --text:#f5f6f5;
     --muted:#8f9491;
     --muted-2:#6b706d;
-    --mint:#8fe3c2;
-    --coral:#e8a380;
-    --dot-green:#7fd9ab;
-    --dot-orange:#d98f5f;
+    --mint:#a5a9ff;
+    --coral:#ec796b;
+    --dot-green:#8d92ff;
+    --dot-orange:#ec796b;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
   html{scroll-behavior:smooth;}
@@ -161,7 +161,7 @@
   .metric-card span{font-size:12.5px;color:var(--muted);}
 
   .final-cta{
-    background:linear-gradient(135deg, rgba(30,40,35,0.9), rgba(10,12,11,0.9));
+    background:linear-gradient(135deg, rgba(41,41,110,0.55), rgba(10,10,28,0.92));
     border:1px solid var(--border);border-radius:20px;padding:52px 48px;margin-top:24px;
     display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;
   }
@@ -210,14 +210,14 @@
     <div class="wrap">
       <div class="ca-badge">
         <span class="ca-label">CA</span>
-        <span class="ca-address">0x8b5c8cdd3db2f416ff19210924fefa16cd32a7a5</span>
+        <span class="ca-address">Starknet address: coming soon</span>
       </div>
       <div class="eyebrow-tag">
         <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="white"/></svg>
-        YIELD ROUTING ON ROBINHOOD CHAIN
+        YIELD ROUTING ON STARKNET
       </div>
-      <h1 class="hero-title">Predictable yield on tokenized stocks.</h1>
-      <p>Deposit AAPL, NVDA, GOOG, or USDG into an ERC-4626 vault. Yieldfy scores every connected venue on the same formula and routes your capital to the best one automatically. No admin approvals.</p>
+      <h1 class="hero-title">Predictable yield on Starknet.</h1>
+      <p>Deposit STRK, ETH, WBTC, or USDC into an ERC-4626 vault written in Cairo. Yieldfy scores every connected Starknet venue on the same formula and routes your capital to the best one automatically. No admin approvals.</p>
       <div class="btn-row">
         <a href="#app" class="btn btn-primary">
           <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.8 5.4L19 10l-5.2 1.6L12 17l-1.8-5.4L5 10l5.2-1.6L12 3z" fill="#0a0a0a"/></svg>
@@ -233,38 +233,38 @@
 
   <div class="eyebrow" id="why" style="margin-top:40px;">Why Yieldfy</div>
   <h2 class="section-title">A rules engine.</h2>
-  <p class="section-desc">Scoring is a fixed formula. Same inputs, same winner, every time. Execution runs on Chainlink Automation with no human in the loop. Every rebalance writes a signed decision to the chain, so you can audit any route after the fact.</p>
+  <p class="section-desc">Scoring is a fixed formula. Same inputs, same winner, every time. Execution runs through an on-chain keeper with no human in the loop. Every rebalance writes a signed decision to Starknet, so you can audit any route after the fact.</p>
 
   <div class="why-grid">
     <div class="why-card">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="11" width="14" height="9" rx="2" stroke="#8fe3c2" stroke-width="1.6"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="#8fe3c2" stroke-width="1.6"/></svg></div>
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="11" width="14" height="9" rx="2" stroke="#a5a9ff" stroke-width="1.6"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="#a5a9ff" stroke-width="1.6"/></svg></div>
       <h3>ERC-4626 Vault</h3>
-      <p>Deposit a supported asset and get vault shares back. Custody and accounting live on-chain. No hot wallet ever holds user funds.</p>
+      <p>Deposit STRK, ETH, WBTC, or USDC and get vault shares back. Custody and accounting live in Cairo contracts on Starknet. No hot wallet ever holds user funds.</p>
     </div>
     <div class="why-card">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6l7-3z" stroke="#8fe3c2" stroke-width="1.6"/></svg></div>
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6l7-3z" stroke="#a5a9ff" stroke-width="1.6"/></svg></div>
       <h3>Deterministic Optimizer</h3>
-      <p>Same inputs, same allocation, every cycle. No black-box model. Every decision is signed and posted on-chain so anyone can verify it.</p>
+      <p>Same inputs, same allocation, every cycle. No black-box model. Rates are read from Pragma oracles and venue contracts, and every decision is posted on-chain so anyone can verify it.</p>
     </div>
     <div class="why-card">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="6" width="12" height="12" rx="2" stroke="#e8a380" stroke-width="1.6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="#e8a380" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="6" width="12" height="12" rx="2" stroke="#ec796b" stroke-width="1.6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="#ec796b" stroke-width="1.6" stroke-linecap="round"/></svg></div>
       <h3>Autonomous Execution</h3>
-      <p>Chainlink Automation runs a rebalance check every 6 hours. No admin clicks a button. No private key sits on a server.</p>
+      <p>A keeper runs a rebalance check every 6 hours. No admin clicks a button. Starknet account abstraction keeps session keys scoped and no private key sits on a server.</p>
     </div>
     <div class="why-card">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6z" stroke="#8fe3c2" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6z" stroke="#a5a9ff" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
       <h3>Simple SDK</h3>
-      <p>@yieldfy/sdk gives you deposit, withdraw, positions, and the last on-chain decision. Any app or bot can plug in without asking.</p>
+      <p>@yieldfy/sdk, built on starknet.js, gives you deposit, withdraw, positions, and the last on-chain decision. Argent, Braavos, or any bot can plug in without asking.</p>
     </div>
     <div class="why-card">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2-7 4 14 2-7h6" stroke="#8fe3c2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2-7 4 14 2-7h6" stroke="#a5a9ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <h3>Venue Adapters</h3>
-      <p>Morpho, Robinhood Earn, Uniswap, and Pleiades at launch. Adding a venue is one adapter plus one multisig call.</p>
+      <p>Vesu, Ekubo, Nostra, Endur, and Troves at launch. Adding a venue is one Cairo adapter plus one multisig call.</p>
     </div>
     <div class="why-card">
-      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c3 4-2 5-1 9 3-1 4-4 4-4 2 3 1 8-3 9-4 1-8-2-8-6 0-4 4-5 3-8 2 0 4 0 5 0z" stroke="#e8a380" stroke-width="1.4"/></svg></div>
+      <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c3 4-2 5-1 9 3-1 4-4 4-4 2 3 1 8-3 9-4 1-8-2-8-6 0-4 4-5 3-8 2 0 4 0 5 0z" stroke="#ec796b" stroke-width="1.4"/></svg></div>
       <h3>Circuit Breaker</h3>
-      <p>The guardian can pull all funds back to the vault and pause routing. One direction only. Withdrawals keep working.</p>
+      <p>The guardian can pull all funds back to the vault and pause routing. One direction only. Withdrawals keep working, with STARK-proven settlement on Ethereum.</p>
     </div>
   </div>
 
@@ -272,7 +272,7 @@
     <div class="stats-card">
       <div class="stat mint"><b>6h</b><span>Rebalance check</span></div>
       <div class="stat mint"><b>ERC-4626</b><span>Vault standard</span></div>
-      <div class="stat coral"><b>~7%</b><span>USDG earn benchmark</span></div>
+      <div class="stat coral"><b>5</b><span>Starknet venues</span></div>
       <div class="stat white"><b>0</b><span>Hot wallets</span></div>
     </div>
   </div>
@@ -281,9 +281,9 @@
   <h2 class="section-title">Trigger. Score. Attest. Route.</h2>
 
   <div class="steps">
-    <div class="step-card"><div class="step-num">01</div><h3>Trigger</h3><p>Chainlink Automation runs a keeper check every 6 hours. No cron job, no key sitting on a server.</p></div>
-    <div class="step-card"><div class="step-num">02</div><h3>Score</h3><p>Pull live APY, TVL, and risk data from every connected venue. Hash the inputs so the result is reproducible.</p></div>
-    <div class="step-card"><div class="step-num">03</div><h3>Attest</h3><p>Post the decision on-chain: winner, runner-up, expected extra yield in bps, and the input hash.</p></div>
+    <div class="step-card"><div class="step-num">01</div><h3>Trigger</h3><p>An on-chain keeper runs a check every 6 hours. No cron job, no admin key sitting on a server.</p></div>
+    <div class="step-card"><div class="step-num">02</div><h3>Score</h3><p>Pull live APY, TVL, and risk data from Vesu, Ekubo, Nostra, Endur, and Troves, plus Pragma prices. Hash the inputs so the result is reproducible.</p></div>
+    <div class="step-card"><div class="step-num">03</div><h3>Attest</h3><p>Post the decision on Starknet: winner, runner-up, expected extra yield in bps, and the input hash.</p></div>
     <div class="step-card"><div class="step-num">04</div><h3>Route</h3><p>If the extra yield beats the rebalance threshold, move funds up to the per-venue cap. Otherwise skip and wait.</p></div>
   </div>
 
@@ -292,7 +292,7 @@
   <div class="scoring-card">
     <div class="scoring-left">
       <h2>Five inputs. One winner.</h2>
-      <p>Every venue gets scored on five numbers, weighted and added up. Highest score wins. The optimizer also estimates how much extra yield the switch is worth, so it only moves capital when the upside beats the gas and slippage. Stablecoins and stock tokens use different weightings picked at deposit.</p>
+      <p>Every venue gets scored on five numbers, weighted and added up. Highest score wins. The optimizer also estimates how much extra yield the switch is worth, so it only moves capital when the upside beats the fees and slippage. Stablecoins and BTC or STRK assets use different weightings picked at deposit.</p>
       <a href="#spec" class="btn-outline-sm">⧉ View Full Spec</a>
     </div>
     <div class="metric-grid">
@@ -300,15 +300,15 @@
       <div class="metric-card"><div class="dot dot-green"></div><h4>Liquidity depth</h4><span>25% · How much can move in and out</span></div>
       <div class="metric-card"><div class="dot dot-orange"></div><h4>Protocol risk</h4><span>20% · Audit status and TVL</span></div>
       <div class="metric-card"><div class="dot dot-green"></div><h4>Correlation buffer</h4><span>15% · Not everything in one place</span></div>
-      <div class="metric-card"><div class="dot dot-green"></div><h4>Rebalance cost</h4><span>5% · Gas plus slippage estimate</span></div>
-      <div class="metric-card"><div class="dot dot-orange"></div><h4>Equity profile</h4><span>Borrow demand, LP fees vs IL, volatility</span></div>
+      <div class="metric-card"><div class="dot dot-green"></div><h4>Rebalance cost</h4><span>5% · Fee plus slippage estimate</span></div>
+      <div class="metric-card"><div class="dot dot-orange"></div><h4>Asset profile</h4><span>Borrow demand, STRK rewards, LP fees vs IL</span></div>
     </div>
   </div>
 
   <div class="final-cta">
     <div>
       <h2>Yield that runs itself.</h2>
-      <p>An ERC-4626 vault on Robinhood Chain that routes to the best venue on a fixed schedule. Same rules, same result, every time.</p>
+      <p>An ERC-4626 vault on Starknet that routes to the best venue on a fixed schedule. Same rules, same result, every time.</p>
     </div>
     <div class="final-cta-buttons">
       <a href="#app" class="btn-pill-white">✨ Launch App</a>
